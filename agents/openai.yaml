@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sky Chrome Screenshot"
+  short_description: "Navigate real Chrome with @oai/sky and send its screenshot"
+  default_prompt: "Use node_repl and @oai/sky only to open Chrome, navigate to the requested URL, and return an actual screenshot of the current Chrome window."
